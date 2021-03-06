@@ -1,5 +1,49 @@
-### # **1. Immutable class in java.**
-[Immutable class in java](https://dzone.com/articles/how-to-create-an-immutable-class-in-java)
+# Important Java Interview Questions:
 
-### 2. Collection videos
-[Collection Videos](https://www.youtube.com/playlist?list=PLFGoYjJG_fqoDQHufg7XVk-yb2w6CNpgF)
+Immutable Class
+
+Singleton Class
+
+HsahMap(internal working)
+
+Conurrent HashMap
+
+Comparable & Comparator
+
+Object Class
+
+Equals() and HashCode()
+
+Why String is immutable in java
+
+Generics in java
+
+Wrapper Class in java
+
+
+Multhereading 
+
+Collection 
+
+Inheritance (default method in interface)
+
+Abstact class
+
+Interface
+
+
+Mthod overloading
+
+Method overriding
+
+
+# Very Important Concepts in JAVA
+
+Java Memory Management
+
+Garbage Collector
+
+JRE/JDK
+
+
+
