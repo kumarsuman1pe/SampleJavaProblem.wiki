@@ -39,7 +39,7 @@ Method overriding
 
 # Very Important Concepts in JAVA
 
-Java Memory Management
+[Java Memory Management](https://www.youtube.com/watch?v=aAjkJW08BGQ)
 
 [Garbage Collector](https://www.youtube.com/watch?v=UnaNQgzw4zY&t=205s)
 
