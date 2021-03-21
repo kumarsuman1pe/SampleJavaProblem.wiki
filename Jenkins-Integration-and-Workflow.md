@@ -2,6 +2,7 @@
 
 [POM Exploring Part 2](https://www.youtube.com/watch?v=LxJzeiTQGoE&t=63s)
 
+[CIC Pipe line](https://www.youtube.com/watch?v=1ji_9scA2C4)
 
 [Jenkins Integration 1](https://www.youtube.com/watch?v=lPxrPqSyCo8)
 
